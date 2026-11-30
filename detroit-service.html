@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>DETROIT SERVICE — Автосервис №1 в Магнитогорске | Рейтинг 4.9★</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Trebuchet MS', sans-serif;
+            color: #1e1e1e;
+            line-height: 1.65;
+            background: white;
+        }
+
+        .demo-banner {
+            background: linear-gradient(90deg, #d63031, #e17055);
+            color: white;
+            text-align: center;
+            padding: 10px 20px;
+            font-size: 12px;
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+            z-index: 2000;
+        }
+
+        .top-bar {
+            background: #2d3436;
+            color: white;
+            padding: 12px 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .top-bar strong {
+            color: #fdcb6e;
+            font-size: 16px;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1600') center/cover fixed;
+            color: white;
+            padding: 60px 20px;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+            letter-spacing: 4px;
+        }
+
+        .hero .slogan {
+            font-size: 26px;
+            margin-bottom: 30px;
+            color: #fdcb6e;
+            font-weight: 600;
+        }
+
+        .hero .description {
+            font-size: 18px;
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+
+        .rating-box {
+            background: rgba(253, 203, 110, 0.95);
+            color: #2d3436;
+            display: inline-block;
+            padding: 15px 35px;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        .rating-box .stars {
+            color: #d63031;
+            font-size: 24px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 16px 40px;
+            font-size: 17px;
+            font-weight: 700;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-call {
+            background: #00b894;
+            color: white;
+        }
+
+        .btn-call:hover {
+            background: #00a383;
+            transform: translateY(-3px);
+        }
+
+        .btn-whatsapp {
+            background: #25d366;
+            color: white;
+        }
+
+        .btn-whatsapp:hover {
+            background: #1ebe57;
+            transform: translateY(-3px);
+        }
+
+        section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 70px 20px;
+        }
+
+        h2 {
+            font-size: 40px;
+            font-weight: 900;
+            margin-bottom: 15px;
+            color: #2d3436;
+        }
+
+        .section-intro {
+            font-size: 18px;
+            color: #636e72;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .why-us {
+            background: #f8f9fa;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .benefit {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .benefit-icon {
+            font-size: 56px;
+            margin-bottom: 15px;
+        }
+
+        .benefit h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #2d3436;
+        }
+
+        .benefit p {
+            color: #636e72;
+            font-size: 15px;
+        }
+
+        .services {
+            background: white;
+        }
+
+        .services-columns {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .service-block {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 12px;
+            border-bottom: 4px solid #fdcb6e;
+        }
+
+        .service-block h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #d63031;
+        }
+
+        .service-block ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .service-block li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #2d3436;
+        }
+
+        .service-block li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #00b894;
+            font-weight: 700;
+        }
+
+        .reviews-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .reviews-section h2 {
+            color: white;
+            text-align: center;
+        }
+
+        .reviews-section .section-intro {
+            color: rgba(255,255,255,0.9);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .review {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .review-stars {
+            color: #fdcb6e;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .review-text {
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .contact {
+            background: #2d3436;
+            color: white;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: white;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .contact-item {
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .contact-item h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #fdcb6e;
+        }
+
+        .contact-item p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .contact-item a {
+            color: #74b9ff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #1e1e1e;
+            color: #999;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 70px;
+            height: 70px;
+            background: #25d366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            text-decoration: none;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+            z-index: 1500;
+            transition: all 0.3s;
+        }
+
+        .floating-whatsapp:hover {
+            transform: scale(1.15);
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero .slogan {
+                font-size: 20px;
+            }
+
+            h2 {
+                font-size: 32px;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-banner">
+        ⚠️ Демо-концепт • Не официальный сайт • Удалим по первой просьбе владельца
+    </div>
+
+    <div class="top-bar">
+        📞 Звоните прямо сейчас: <strong>+7 (3519) 45-80-30</strong> или WhatsApp: <strong>+7 (912) 805-80-30</strong>
+    </div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>DETROIT SERVICE</h1>
+            <p class="slogan">Автосервис, которому доверяют</p>
+            <p class="description">Комплексный ремонт и диагностика автомобилей любой сложности. Работаем с японскими, европейскими, корейскими и китайскими авто.</p>
+            
+            <div class="rating-box">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <div>4.9 из 5 • 394 отзыва</div>
+            </div>
+
+            <div class="buttons">
+                <a href="tel:+73519458030" class="btn btn-call">📞 Позвонить</a>
+                <a href="https://wa.me/79128058030" class="btn btn-whatsapp">💬 WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us">
+        <h2>Почему выбирают Detroit Service</h2>
+        <p class="section-intro">Мы — один из лидеров рынка автосервисов в Магнитогорске</p>
+
+        <div class="benefits-grid">
+            <div class="benefit">
+                <div class="benefit-icon">🔬</div>
+                <h3>Точная диагностика</h3>
+                <p>Выездная и стационарная диагностика на современном оборудовании</p>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit-icon">👨‍🔧</div>
+                <h3>Профильные специалисты</h3>
+                <p>Каждый узел ремонтирует отдельный мастер-эксперт</p>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit-icon">🛡️</div>
+                <h3>Официальная гарантия</h3>
+                <p>Гарантия на все виды работ и использованные запчасти</p>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit-icon">⏰</div>
+                <h3>Работаем 7 дней</h3>
+                <p>Пн-Вс: 9:00-19:00. Всегда готовы помочь</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2>Полный спектр услуг</h2>
+        <p class="section-intro">От диагностики до капитального ремонта</p>
+
+        <div class="services-columns">
+            <div class="service-block">
+                <h3>🔧 Ремонт двигателей</h3>
+                <ul>
+                    <li>Капитальный ремонт</li>
+                    <li>Замена ГБЦ</li>
+                    <li>Замена ГРМ</li>
+                    <li>Замена прокладок</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>⚙️ Ремонт трансмиссии</h3>
+                <ul>
+                    <li>АКПП</li>
+                    <li>Вариаторы</li>
+                    <li>Раздаточные коробки</li>
+                    <li>Сцепление</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>🚗 Ремонт ходовой</h3>
+                <ul>
+                    <li>Подвеска</li>
+                    <li>Рулевое управление</li>
+                    <li>Амортизаторы</li>
+                    <li>Шаровые опоры</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>💻 Диагностика</h3>
+                <ul>
+                    <li>Компьютерная диагностика</li>
+                    <li>Выездная диагностика</li>
+                    <li>Диагностика подвески</li>
+                    <li>Сканирование ошибок</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>⚡ Автоэлектрика</h3>
+                <ul>
+                    <li>Ремонт электропроводки</li>
+                    <li>Замена датчиков</li>
+                    <li>Ремонт генераторов</li>
+                    <li>Ремонт стартеров</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>❄️ Кондиционеры</h3>
+                <ul>
+                    <li>Заправка кондиционеров</li>
+                    <li>Ремонт системы климат-контроля</li>
+                    <li>Диагностика утечек</li>
+                    <li>Замена компрессора</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>🛡️ Антикор и сварка</h3>
+                <ul>
+                    <li>Антикоррозийная обработка</li>
+                    <li>Сварка кузова</li>
+                    <li>Сварка глушителей</li>
+                    <li>Защита днища</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>🔥 Дизельный сервис</h3>
+                <ul>
+                    <li>Ремонт дизельных двигателей</li>
+                    <li>Замена форсунок</li>
+                    <li>Ремонт ТНВД</li>
+                    <li>Диагностика дизеля</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section">
+        <h2>Что говорят наши клиенты</h2>
+        <p class="section-intro">394 отзыва • Средний рейтинг 4.9 из 5</p>
+
+        <div class="reviews-grid">
+            <div class="review">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">Клиент доволен тщательной диагностикой и быстрым устранением неисправностей. Отмечает, что каждую задачу выполняет отдельный профильный специалист. Качественный ремонт ходовой, двигателя и КПП. Современное оборудование и гарантия на работы.</p>
+            </div>
+
+            <div class="review">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">Клиент обратился с проблемой машины и заменой масла. Похвалил полную диагностику и узкую специализацию мастеров по разным узлам (ходовая, вариатор, двигатель). Современное оборудование, гарантия на услуги.</p>
+            </div>
+
+            <div class="review">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">Клиент в восторге от комплексного подхода: от замены масла до капремонта сложных узлов. Отмечает профильных специалистов на каждый узел, досконально ищут причину поломки. Новейшее оборудование, официальная гарантия.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Контакты и режим работы</h2>
+
+        <div class="contact-grid">
+            <div class="contact-item">
+                <h3>📞 Телефоны</h3>
+                <p>
+                    <a href="tel:+73519458030">+7 (3519) 45-80-30</a><br>
+                    WhatsApp/Viber:<br>
+                    <a href="https://wa.me/79128058030">+7 (912) 805-80-30</a>
+                </p>
+            </div>
+
+            <div class="contact-item">
+                <h3>📍 Адрес</h3>
+                <p>Вокзальная ул., 1, стр. 1<br>Магнитогорск</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>⏰ Режим работы</h3>
+                <p>Понедельник — Воскресенье<br>9:00 — 19:00<br>Без выходных</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>🚗 Специализация</h3>
+                <p>Японские • Европейские<br>Корейские • Китайские авто</p>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/79128058030" class="floating-whatsapp">💬</a>
+
+    <footer>
+        © DETROIT SERVICE | Демо-концепт сайта | Автосервис полного цикла • Рейтинг 4.9★
+    </footer>
+</body>
+</html>
