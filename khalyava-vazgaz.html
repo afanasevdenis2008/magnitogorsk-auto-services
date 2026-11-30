@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Халява ВазГаз — Авторазбор №1 в Магнитогорске | Рейтинг 3.9★</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Trebuchet MS', sans-serif;
+            color: #1e1e1e;
+            line-height: 1.65;
+            background: white;
+        }
+
+        .demo-banner {
+            background: linear-gradient(90deg, #d63031, #e17055);
+            color: white;
+            text-align: center;
+            padding: 10px 20px;
+            font-size: 12px;
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+            z-index: 2000;
+        }
+
+        .top-bar {
+            background: #2d3436;
+            color: white;
+            padding: 12px 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .top-bar strong {
+            color: #fdcb6e;
+            font-size: 16px;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), 
+                        url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=1600') center/cover fixed;
+            color: white;
+            padding: 60px 20px;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+            letter-spacing: 4px;
+        }
+
+        .hero .slogan {
+            font-size: 26px;
+            margin-bottom: 30px;
+            color: #fdcb6e;
+            font-weight: 600;
+        }
+
+        .hero .description {
+            font-size: 18px;
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+
+        .rating-box {
+            background: rgba(253, 203, 110, 0.95);
+            color: #2d3436;
+            display: inline-block;
+            padding: 15px 35px;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        .rating-box .stars {
+            color: #d63031;
+            font-size: 24px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 16px 40px;
+            font-size: 17px;
+            font-weight: 700;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-call {
+            background: #00b894;
+            color: white;
+        }
+
+        .btn-call:hover {
+            background: #00a383;
+            transform: translateY(-3px);
+        }
+
+        .btn-catalog {
+            background: #fdcb6e;
+            color: #2d3436;
+        }
+
+        .btn-catalog:hover {
+            background: #f1b547;
+            transform: translateY(-3px);
+        }
+
+        section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 70px 20px;
+        }
+
+        h2 {
+            font-size: 40px;
+            font-weight: 900;
+            margin-bottom: 15px;
+            color: #2d3436;
+        }
+
+        .section-intro {
+            font-size: 18px;
+            color: #636e72;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .stock-info {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .stock-info h2 {
+            color: white;
+        }
+
+        .stock-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .stat-box {
+            background: rgba(255,255,255,0.15);
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 900;
+            margin-bottom: 10px;
+            color: #fdcb6e;
+        }
+
+        .stat-label {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .parts-catalog {
+            background: white;
+        }
+
+        .filter-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .filter-tab {
+            padding: 12px 25px;
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .filter-tab:hover, .filter-tab.active {
+            background: #fdcb6e;
+            border-color: #f1b547;
+            color: #2d3436;
+        }
+
+        .parts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .part-card {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 25px;
+            border: 2px solid #e9ecef;
+            transition: all 0.3s;
+        }
+
+        .part-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border-color: #fdcb6e;
+        }
+
+        .part-image {
+            font-size: 48px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .part-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: #2d3436;
+            margin-bottom: 8px;
+        }
+
+        .part-compatibility {
+            font-size: 13px;
+            color: #636e72;
+            margin-bottom: 12px;
+        }
+
+        .part-price {
+            font-size: 24px;
+            font-weight: 900;
+            color: #d63031;
+            margin-bottom: 10px;
+        }
+
+        .part-status {
+            display: inline-block;
+            padding: 6px 12px;
+            background: #00b894;
+            color: white;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .part-status.limited {
+            background: #fdcb6e;
+            color: #2d3436;
+        }
+
+        .services {
+            background: #f8f9fa;
+        }
+
+        .services-columns {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .service-block {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            border-bottom: 4px solid #fdcb6e;
+        }
+
+        .service-block h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #d63031;
+        }
+
+        .service-block ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .service-block li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #2d3436;
+        }
+
+        .service-block li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #00b894;
+            font-weight: 700;
+        }
+
+        .reviews-section {
+            background: linear-gradient(135deg, #2d3436 0%, #34495e 100%);
+            color: white;
+        }
+
+        .reviews-section h2 {
+            color: white;
+            text-align: center;
+        }
+
+        .reviews-section .section-intro {
+            color: rgba(255,255,255,0.9);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .review {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .review-stars {
+            color: #fdcb6e;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .review-text {
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .contact {
+            background: white;
+            text-align: center;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .contact-item {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            border-top: 4px solid #fdcb6e;
+        }
+
+        .contact-item h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #2d3436;
+        }
+
+        .contact-item p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #636e72;
+        }
+
+        .contact-item a {
+            color: #d63031;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #1e1e1e;
+            color: #999;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        .floating-call {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 70px;
+            height: 70px;
+            background: #00b894;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            text-decoration: none;
+            box-shadow: 0 8px 25px rgba(0, 184, 148, 0.5);
+            z-index: 1500;
+            transition: all 0.3s;
+        }
+
+        .floating-call:hover {
+            transform: scale(1.15);
+            box-shadow: 0 10px 30px rgba(0, 184, 148, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero .slogan {
+                font-size: 20px;
+            }
+
+            h2 {
+                font-size: 32px;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .filter-tabs {
+                justify-content: flex-start;
+                overflow-x: auto;
+            }
+
+            .search-section {
+                padding: 30px 15px;
+            }
+
+            .search-box, .model-select {
+                width: 100%;
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+    <script>
+        // Данные запчастей
+        const allParts = [
+            { name: "Двигатель ВАЗ 2110-12 (1.6)", models: ["ВАЗ 2110", "ВАЗ 2111", "ВАЗ 2112", "Приора"], price: "от 15 000", category: "engine", status: "available" },
+            { name: "КПП 5-ступка ВАЗ", models: ["ВАЗ 2108", "ВАЗ 2109", "ВАЗ 2110", "ВАЗ 2114", "ВАЗ 2115", "Калина"], price: "от 8 000", category: "transmission", status: "available" },
+            { name: "Дверь передняя левая", models: ["ВАЗ 2110", "ВАЗ 2111", "ВАЗ 2112"], price: "от 2 500", category: "body", status: "available" },
+            { name: "Фара передняя", models: ["ВАЗ 2114", "ВАЗ 2115"], price: "от 1 200", category: "body", status: "available" },
+            { name: "Генератор", models: ["ВАЗ 2110", "ВАЗ 2111", "ВАЗ 2112", "ВАЗ 2114", "ВАЗ 2115", "Приора"], price: "от 2 000", category: "engine", status: "available" },
+            { name: "Стартер", models: ["ВАЗ Классика", "ВАЗ 2108", "ВАЗ 2109", "ВАЗ 2110", "ВАЗ 2114", "ВАЗ 2115"], price: "от 1 500", category: "engine", status: "available" },
+            { name: "Капот", models: ["ВАЗ 2110", "ВАЗ 2111", "ВАЗ 2112"], price: "от 3 000", category: "body", status: "limited" },
+            { name: "Раздатка", models: ["Нива", "Шевроле Нива"], price: "от 12 000", category: "transmission", status: "available" },
+            { name: "Радиатор охлаждения", models: ["ВАЗ 2110", "Приора", "Калина"], price: "от 1 800", category: "engine", status: "available" },
+            { name: "Торпедо в сборе", models: ["ВАЗ 2110", "ВАЗ 2111", "ВАЗ 2112"], price: "от 4 500", category: "body", status: "available" },
+            { name: "Амортизатор передний", models: ["ВАЗ 2110", "ВАЗ 2111", "ВАЗ 2112", "Приора"], price: "от 800", category: "suspension", status: "available" },
+            { name: "Рычаг передней подвески", models: ["ВАЗ 2110", "ВАЗ 2111", "ВАЗ 2112"], price: "от 600", category: "suspension", status: "available" },
+            { name: "Бампер передний", models: ["ВАЗ 2110", "ВАЗ 2114", "Приора"], price: "от 2 000", category: "body", status: "available" },
+            { name: "Крыло переднее", models: ["ВАЗ 2110", "ВАЗ 2112", "ВАЗ 2114"], price: "от 1 500", category: "body", status: "available" },
+            { name: "Руль", models: ["ВАЗ 2110", "ВАЗ 2114", "ВАЗ 2115", "Калина"], price: "от 500", category: "body", status: "available" },
+            { name: "Сиденья передние", models: ["ВАЗ 2110", "ВАЗ 2112", "Приора"], price: "от 3 000", category: "body", status: "available" },
+            { name: "Коробка раздаточная", models: ["Нива", "Шевроле Нива"], price: "от 15 000", category: "transmission", status: "available" },
+            { name: "Редуктор задний", models: ["ВАЗ Классика", "Нива"], price: "от 5 000", category: "transmission", status: "available" }
+        ];
+
+        let currentFilter = 'all';
+        let currentSearch = '';
+        let currentModel = 'all';
+
+        function filterParts() {
+            const partsGrid = document.getElementById('partsGrid');
+            
+            let filtered = allParts.filter(part => {
+                const matchesCategory = currentFilter === 'all' || part.category === currentFilter;
+                const matchesSearch = currentSearch === '' || 
+                    part.name.toLowerCase().includes(currentSearch.toLowerCase());
+                const matchesModel = currentModel === 'all' || 
+                    part.models.some(m => m.toLowerCase().includes(currentModel.toLowerCase()));
+                
+                return matchesCategory && matchesSearch && matchesModel;
+            });
+
+            partsGrid.innerHTML = filtered.map(part => `
+                <div class="part-card">
+                    <div class="part-image">${getCategoryIcon(part.category)}</div>
+                    <div class="part-name">${part.name}</div>
+                    <div class="part-compatibility">${part.models.join(', ')}</div>
+                    <div class="part-price">${part.price} ₽</div>
+                    <span class="part-status ${part.status === 'limited' ? 'limited' : ''}">
+                        ${part.status === 'available' ? '✓ В наличии' : '⚠️ Ограничено'}
+                    </span>
+                </div>
+            `).join('');
+
+            if (filtered.length === 0) {
+                partsGrid.innerHTML = `
+                    <div style="grid-column: 1/-1; text-align: center; padding: 40px; color: #636e72;">
+                        <div style="font-size: 48px; margin-bottom: 15px;">🔍</div>
+                        <p>Запчасти не найдены</p>
+                        <p style="font-size: 14px; margin-top: 10px;">Попробуйте изменить параметры поиска или позвоните нам</p>
+                    </div>
+                `;
+            }
+        }
+
+        function getCategoryIcon(category) {
+            const icons = {
+                engine: '🔧',
+                transmission: '⚙️',
+                body: '🚪',
+                suspension: '🛞'
+            };
+            return icons[category] || '🔧';
+        }
+
+        function setFilter(filter) {
+            currentFilter = filter;
+            document.querySelectorAll('.filter-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            filterParts();
+        }
+
+        function searchParts(value) {
+            currentSearch = value;
+            filterParts();
+        }
+
+        function selectModel(value) {
+            currentModel = value;
+            filterParts();
+        }
+
+        // Инициализация при загрузке
+        document.addEventListener('DOMContentLoaded', function() {
+            filterParts();
+        });
+    </script>
+</head>
+<body>
+    <div class="demo-banner">
+        ⚠️ Демо-концепт • Не официальный сайт • Удалим по первой просьбе владельца
+    </div>
+
+    <div class="top-bar">
+        📞 Звоните: <strong>+7 (3519) 45-16-11</strong> или <strong>+7 (912) 805-16-11</strong>
+    </div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ХАЛЯВА ВазГаз</h1>
+            <p class="slogan">Авторазбор №1 • Более 1 млн запчастей</p>
+            <p class="description">Крупнейший центр разбора отечественных автомобилей в Магнитогорске. Работаем с ВАЗ, ГАЗ, Газелями, японскими и немецкими авто.</p>
+            
+            <div class="rating-box">
+                <div class="stars">⭐⭐⭐⭐</div>
+                <div>3.9 из 5 • 26 отзывов</div>
+            </div>
+
+            <div class="buttons">
+                <a href="tel:+73519451611" class="btn btn-call">📞 Позвонить</a>
+                <a href="#catalog" class="btn btn-catalog">📦 Каталог запчастей</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="stock-info">
+        <h2>Наш склад</h2>
+        <p class="section-intro" style="color: rgba(255,255,255,0.9);">Огромный ассортимент б/у запчастей для отечественных и иномарок</p>
+
+        <div class="stock-stats">
+            <div class="stat-box">
+                <div class="stat-number">1 000 000+</div>
+                <div class="stat-label">Запчастей в наличии</div>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-number">ВАЗ • ГАЗ</div>
+                <div class="stat-label">Основная специализация</div>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-number">3.9★</div>
+                <div class="stat-label">Рейтинг на Яндекс.Картах</div>
+            </div>
+
+            <div class="stat-box">
+                <div class="stat-number">Пн-Пт</div>
+                <div class="stat-label">9:00 — 18:00</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="parts-catalog" id="catalog">
+        <h2>Каталог запчастей</h2>
+        <p class="section-intro">Популярные запчасти в наличии по доступным ценам</p>
+
+        <!-- Поиск и фильтры -->
+        <div style="max-width: 900px; margin: 0 auto 40px; background: #f8f9fa; padding: 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08);">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                <div>
+                    <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #2d3436;">🔍 Поиск запчасти</label>
+                    <input 
+                        type="text" 
+                        id="searchInput"
+                        placeholder="Введите название (например: генератор, дверь...)"
+                        oninput="searchParts(this.value)"
+                        style="width: 100%; padding: 12px 15px; border: 2px solid #e9ecef; border-radius: 8px; font-size: 15px; transition: all 0.3s;"
+                        onfocus="this.style.borderColor='#fdcb6e'"
+                        onblur="this.style.borderColor='#e9ecef'"
+                    />
+                </div>
+
+                <div>
+                    <label style="display: block; font-weight: 600; margin-bottom: 8px; color: #2d3436;">🚗 Модель автомобиля</label>
+                    <select 
+                        id="modelSelect"
+                        onchange="selectModel(this.value)"
+                        style="width: 100%; padding: 12px 15px; border: 2px solid #e9ecef; border-radius: 8px; font-size: 15px; background: white; cursor: pointer; transition: all 0.3s;"
+                        onfocus="this.style.borderColor='#fdcb6e'"
+                        onblur="this.style.borderColor='#e9ecef'"
+                    >
+                        <option value="all">Все модели</option>
+                        <optgroup label="ВАЗ Классика">
+                            <option value="ВАЗ Классика">ВАЗ 2101-2107 (Классика)</option>
+                        </optgroup>
+                        <optgroup label="ВАЗ Переднеприводные">
+                            <option value="ВАЗ 2108">ВАЗ 2108 (Восьмёрка)</option>
+                            <option value="ВАЗ 2109">ВАЗ 2109 (Девятка)</option>
+                            <option value="ВАЗ 2110">ВАЗ 2110 (Десятка)</option>
+                            <option value="ВАЗ 2111">ВАЗ 2111 (Универсал)</option>
+                            <option value="ВАЗ 2112">ВАЗ 2112 (Купе)</option>
+                            <option value="ВАЗ 2114">ВАЗ 2114 (Самара-2)</option>
+                            <option value="ВАЗ 2115">ВАЗ 2115 (Самара-2)</option>
+                        </optgroup>
+                        <optgroup label="Современные ВАЗ">
+                            <option value="Приора">Приора</option>
+                            <option value="Калина">Калина</option>
+                            <option value="Гранта">Гранта</option>
+                        </optgroup>
+                        <optgroup label="Внедорожники">
+                            <option value="Нива">Нива</option>
+                            <option value="Шевроле Нива">Шевроле Нива</option>
+                        </optgroup>
+                        <optgroup label="ГАЗ">
+                            <option value="Газель">Газель</option>
+                            <option value="Волга">Волга</option>
+                        </optgroup>
+                    </select>
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 10px; align-items: center; padding: 15px; background: rgba(253, 203, 110, 0.15); border-radius: 8px; border-left: 4px solid #fdcb6e;">
+                <div style="font-size: 24px;">💡</div>
+                <div style="font-size: 13px; color: #636e72;">
+                    <strong style="color: #2d3436;">Не нашли нужную запчасть?</strong> 
+                    Позвоните нам — на складе более 1 млн деталей, многие еще не добавлены в каталог!
+                </div>
+            </div>
+        </div>
+
+        <div class="filter-tabs">
+            <div class="filter-tab active" onclick="setFilter('all')">🔥 Популярное</div>
+            <div class="filter-tab" onclick="setFilter('engine')">🔧 Двигатель</div>
+            <div class="filter-tab" onclick="setFilter('transmission')">⚙️ Трансмиссия</div>
+            <div class="filter-tab" onclick="setFilter('body')">🚗 Кузов</div>
+            <div class="filter-tab" onclick="setFilter('suspension')">🛞 Подвеска</div>
+        </div>
+
+        <div class="parts-grid" id="partsGrid">
+            <!-- Запчасти будут загружены через JavaScript -->
+        </div>
+
+        <p style="text-align: center; margin-top: 40px; color: #636e72; font-size: 15px;">
+            * Цены ориентировочные и зависят от состояния запчасти. Точную стоимость уточняйте по телефону.
+        </p>
+    </section>
+
+    <section class="services">
+        <h2>Услуги автосервиса</h2>
+        <p class="section-intro">Не только запчасти — полный комплекс услуг по ремонту</p>
+
+        <div class="services-columns">
+            <div class="service-block">
+                <h3>🔧 Установка агрегатов</h3>
+                <ul>
+                    <li>Установка двигателей (ДВС)</li>
+                    <li>Установка АКПП</li>
+                    <li>Установка МКПП</li>
+                    <li>Установка вариаторов</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>🚗 Кузовной ремонт</h3>
+                <ul>
+                    <li>Ремонт кузова</li>
+                    <li>Замена элементов кузова</li>
+                    <li>Сварочные работы</li>
+                    <li>Покраска деталей</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>⚙️ Ремонт двигателя</h3>
+                <ul>
+                    <li>Ремонт бензиновых двигателей</li>
+                    <li>Замена ГРМ</li>
+                    <li>Замена прокладок</li>
+                    <li>Ремонт ГБЦ</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>🛠 Ремонт ходовой</h3>
+                <ul>
+                    <li>Диагностика подвески</li>
+                    <li>Замена амортизаторов</li>
+                    <li>Замена рычагов</li>
+                    <li>Замена шаровых опор</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>🔩 Ремонт трансмиссии</h3>
+                <ul>
+                    <li>Ремонт МКПП</li>
+                    <li>Замена сцепления</li>
+                    <li>Ремонт ШРУСов</li>
+                    <li>Замена масла в КПП</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>⚡ Электрика</h3>
+                <ul>
+                    <li>Ремонт стартеров</li>
+                    <li>Ремонт генераторов</li>
+                    <li>Ремонт электронных систем</li>
+                    <li>Диагностика проводки</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>🛞 Шиномонтаж</h3>
+                <ul>
+                    <li>Монтаж/демонтаж шин</li>
+                    <li>Балансировка колес</li>
+                    <li>Ремонт проколов</li>
+                    <li>Продажа резины и дисков</li>
+                </ul>
+            </div>
+
+            <div class="service-block">
+                <h3>🚚 Грузовой сервис</h3>
+                <ul>
+                    <li>Ремонт грузовиков</li>
+                    <li>Ремонт Газелей</li>
+                    <li>Ремонт автобусов</li>
+                    <li>Ремонт спецтехники</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section">
+        <h2>Что говорят наши клиенты</h2>
+        <p class="section-intro">26 отзывов • Средний рейтинг 3.9 из 5</p>
+
+        <div class="reviews-grid">
+            <div class="review">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">Хороший сервис и авторазбор отличный, много чего есть по доступным ценам, механики выполняют свои обязанности четко. Рекомендую обращаться сюда за запчастями и ремонтом.</p>
+            </div>
+
+            <div class="review">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">Быстро, качественно и не дорого отремонтировали машину. Нашли нужные запчасти на месте, не пришлось ждать заказа. Работа выполнена на совесть.</p>
+            </div>
+
+            <div class="review">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">Профессионально и в короткие сроки отремонтируют ваш авто. Большой выбор автозапчастей. Не дорого. Качественно с гарантией. Всем рекомендую!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Контакты и режим работы</h2>
+
+        <div class="contact-grid">
+            <div class="contact-item">
+                <h3>📞 Телефоны</h3>
+                <p>
+                    <a href="tel:+73519451611">+7 (3519) 45-16-11</a><br>
+                    <a href="tel:+79128051611">+7 (912) 805-16-11</a><br>
+                    <a href="tel:+79995896381">+7 (999) 589-63-81</a>
+                </p>
+            </div>
+
+            <div class="contact-item">
+                <h3>📍 Адрес</h3>
+                <p>ул. Автомобилистов, 5а/1<br>Магнитогорск<br>Ленинский район</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>⏰ Режим работы</h3>
+                <p>Понедельник — Пятница<br>9:00 — 18:00<br><br>Суббота — Воскресенье<br>Выходной</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>📧 Email</h3>
+                <p><a href="mailto:tae119@mail.ru">tae119@mail.ru</a></p>
+            </div>
+
+            <div class="contact-item">
+                <h3>🚗 Специализация</h3>
+                <p>ВАЗ • ГАЗ • Газели<br>Японские авто<br>Немецкие авто</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>💳 Оплата</h3>
+                <p>Наличные<br>Перевод с карты<br>Оплата через интернет<br>Через банк</p>
+            </div>
+        </div>
+    </section>
+
+    <a href="tel:+73519451611" class="floating-call">📞</a>
+
+    <footer>
+        © Халява ВазГаз | Демо-концепт сайта | Авторазбор • 1 млн запчастей • Рейтинг 3.9★
+    </footer>
+</body>
+</html>
